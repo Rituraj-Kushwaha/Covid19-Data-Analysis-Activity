@@ -1,0 +1,11 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Python scripts
+*.py text eol=lf
+
+# Markdown files
+*.md text eol=lf
+
+# CSV data files (treat as text but don't diff them if they are too large)
+*.csv text -diff
